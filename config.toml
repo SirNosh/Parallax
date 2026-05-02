@@ -1,0 +1,37 @@
+[general]
+burst_size = 3
+max_bursts = 50
+max_full_recalculates = 3
+max_partial_per_step = 2
+log_level = "INFO"
+
+[cloud]
+project_id = ""  # Override via GOOGLE_CLOUD_PROJECT env var
+location = "us-central1"
+model_id = "gemini-3.1-pro-preview"
+temperature = 0.2
+max_output_tokens = 8192
+timeout_seconds = 120
+
+[edge]
+vlm_backend = "holo2"  # "holo2" | "groundnext" | "mock"
+vlm_endpoint = "http://localhost:8000/v1"
+confidence_threshold = 0.7
+screenshot_max_dimension = 1280
+
+[automation]
+wait_ready_interval_ms = 200
+wait_ready_timeout_ms = 10000
+post_action_wait_ms = 300
+pixel_delta_threshold = 0.01
+
+[safety]
+enable_blocklist = true
+enable_confirmation = true
+enable_rollback = true
+max_clicks_per_second = 5
+forbidden_hotkeys = [["ctrl", "alt", "delete"], ["ctrl", "alt", "del"]]
+
+[watchdog]
+wait_poll_interval_s = 5
+wait_max_timeout_s = 120

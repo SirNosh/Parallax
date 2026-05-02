@@ -1,0 +1,45 @@
+{
+  "macro_intent": "Open Notepad and type Hello World",
+  "ledger_version": 1,
+  "display_metadata": {
+    "resolution": [1920, 1080],
+    "dpi_scale": 1.0,
+    "monitors": 1
+  },
+  "primitives": [
+    {
+      "step_id": 1,
+      "action_type": "click",
+      "target_description": "Windows search bar or Start menu",
+      "expected_result": "Search/Start menu opens",
+      "requires_confirmation": false,
+      "wait_after_ms": 500
+    },
+    {
+      "step_id": 2,
+      "action_type": "type",
+      "target_description": "Search input field",
+      "expected_result": "Text 'notepad' appears in search",
+      "requires_confirmation": false,
+      "wait_after_ms": 1000,
+      "text_input": "notepad"
+    },
+    {
+      "step_id": 3,
+      "action_type": "click",
+      "target_description": "Notepad application in search results",
+      "expected_result": "Notepad application launches",
+      "requires_confirmation": false,
+      "wait_after_ms": 2000
+    },
+    {
+      "step_id": 4,
+      "action_type": "type",
+      "target_description": "Text editing area in Notepad",
+      "expected_result": "'Hello World' text appears in Notepad",
+      "requires_confirmation": false,
+      "wait_after_ms": 0,
+      "text_input": "Hello World"
+    }
+  ]
+}

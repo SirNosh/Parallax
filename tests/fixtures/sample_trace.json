@@ -1,0 +1,35 @@
+[
+  {
+    "step_id": 1,
+    "primitive_text": "Windows search bar or Start menu",
+    "action_type": "click",
+    "coordinates": [960, 1060],
+    "confidence": 0.95,
+    "timestamp_ms": 1709654321000,
+    "screenshot_hash": "a3f8b2c1d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1",
+    "thumbnail_b64": null,
+    "post_action_delta": 0.42
+  },
+  {
+    "step_id": 2,
+    "primitive_text": "Search input field",
+    "action_type": "type",
+    "coordinates": [960, 540],
+    "confidence": 0.88,
+    "timestamp_ms": 1709654322500,
+    "screenshot_hash": "b4c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9",
+    "thumbnail_b64": null,
+    "post_action_delta": 0.31
+  },
+  {
+    "step_id": 3,
+    "primitive_text": "Notepad application in search results",
+    "action_type": "click",
+    "coordinates": [960, 480],
+    "confidence": 0.91,
+    "timestamp_ms": 1709654324500,
+    "screenshot_hash": "c5d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0",
+    "thumbnail_b64": null,
+    "post_action_delta": 0.55
+  }
+]
